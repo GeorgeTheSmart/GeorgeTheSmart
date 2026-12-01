@@ -20,7 +20,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | **[Clearpath](https://github.com/GeorgeTheSmart/Clearpath)** | AI agent for IT incident triage and response on a self-service cloud platform (AIOps). *In active development.* | Python · LLMs · Agents · Cloud |
-| **Meridian** | High-performance limit order book and matching engine, being extended into an NSE-style exchange engine. *In active development.* | C++20 · HFT design |
+| **[Meridian](https://github.com/GeorgeTheSmart/Meridian)** | NSE-style stock exchange matching engine: ~27M msgs/s core book, zero heap allocations on the hot path, WAL + crash recovery, sharding, TCP/UDP market data. | C++20 · Lock-free · HFT design |
 | **EduVision** | Multimodal AI learning assistant for visually impaired students: OCR, summaries, quizzes and adaptive tutoring. | Python · PyTorch · Transformers · OCR |
 | **Reinforced-LLM Tutor** | Multi-agent tutoring framework that uses RL (MDPs) to choose teaching strategies from a dynamic student model. | LLMs · RAG · RL · Multi-agent |
 | **[LearnSphere](https://github.com/GeorgeTheSmart/Edu-Sphere)** | AI platform that generates personalised courses, with real-time analytics and a chat tutor. | TypeScript · AI |
