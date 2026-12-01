@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm George 👋</h1>
-<h3 align="center">AI Engineer &amp; Systems Developer — building intelligent systems, model to metal.</h3>
+<h3 align="center">Embedded Software Engineer Intern @ KONE · AI Engineer &amp; Systems Developer<br/>Building intelligent systems, model to metal.</h3>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/george-a-a2b664291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -45,9 +45,10 @@
 
 ### 🔭 Right now
 
+- 🛗 **Embedded Software Engineer Intern at KONE** (since September 2026)
 - Building **Clearpath**, an autonomous incident-triage agent
 - Extending **Meridian** into an exchange-grade matching engine
-- Open to **roles, internships and collaborations** in AI engineering and systems
+- Open to **collaborations** in AI engineering and systems
 
 ---
 <p align="center"><i>"Make models useful for real people, and make systems fast and correct."</i></p>
